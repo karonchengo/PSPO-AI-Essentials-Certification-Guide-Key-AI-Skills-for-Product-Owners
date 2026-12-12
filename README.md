@@ -1,0 +1,1 @@
+# PSPO-AI-Essentials-Certification-Guide-Key-AI-Skills-for-Product-Owners
